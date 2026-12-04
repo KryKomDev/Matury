@@ -3,10 +3,12 @@
     - name: Společenské vědy
       href: humanitni/zsv/
 
-- name: Cizojazyčný
+- name: Jazyky
   items:
-    - name: Anglický jazyk
-      href: cizojazycny/anglictina/
+    - name: Angličtina
+      href: anglictina/
+    - name: Čeština
+      href: cestina/
 
 - name: Přírodovědný
   items:

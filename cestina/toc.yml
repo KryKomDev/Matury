@@ -1,0 +1,22 @@
+- name: Přehled
+  href: index.md
+- name: Sloh
+  href: sloh.md
+- name: Období
+  href: obdobi.md
+  items: 
+    - name: Starověk
+      href: obdobi/starovek.md
+    - name: Středověk
+      href: obdobi/stredovek.md
+    - name: Novověk
+      href: obdobi/novovek.md
+    - name: Současnost
+      href: obdobi/soucasnost.md
+- name: Rozbory
+  href: rozbory.md  
+  items:
+    - name: 1984
+      href: rozbory/1984.md
+    - name: Animal Farm
+      href: rozbory/animal-farm.md

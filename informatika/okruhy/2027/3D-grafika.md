@@ -1,1 +1,1 @@
-# Počítačov 3D grafika
+# Počítačová 3D grafika

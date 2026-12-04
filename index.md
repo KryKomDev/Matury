@@ -13,9 +13,10 @@ Měla by posloužit jako studijní materiál pro maturity.
 
 * [Společenské vědy](./humanitni/zsv/index.md)
 
-### Cizojazyčný
+### Jazyky
 
-* [Anglický jazyk](./cizojazycny/anglictina/index.md)
+* [Čeština](./cestina/index.md)
+* [Angličtina](./anglictina/index.md)
 
 ### Přírodovědný
 
