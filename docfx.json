@@ -43,6 +43,16 @@
       "_accentColor": "#939ae6",
       "_enableSearch": true,
       "pdf": false,
+      "_calloutNoteHeading": "Poznámka",
+      "_calloutNoteColor": "#3d7dcc",
+      "_calloutTipHeading": "Tip",
+      "_calloutTipColor": "#3dcc95",
+      "_calloutImportantHeading": "Důležité",
+      "_calloutImportantColor": "#c732bf",
+      "_calloutWarningHeading": "Varování",
+      "_calloutWarningColor": "#c28548",
+      "_calloutCautionHeading": "Pozor!",
+      "_calloutCautionColor": "#c24848",
       "_appFooter": "<span>Copyright &copy; 2026-2027 <a href='https://github.com/KryKomDev/Matury/blob/main/AUTHORS.md' target='_blank'>Autoři</a> · Licencováno pod CC-BY-SA 4.0 · Zdrojový kód na <a href='https://github.com/KryKomDev/Matury' target='_blank'>GitHub</a> · Generováno pomocí <a href='https://dotnet.github.io/docfx/' target='_blank'>DocFX</a> s šablonou <a href='https://github.com/KryKomDev/PhaseK4docfx' target='_blank'>PhaseK4docfx</a></span>"
     }
   }
