@@ -11,18 +11,18 @@ Měla by posloužit jako studijní materiál pro maturity.
 
 ### Humanitní
 
-* [Společenské vědy](./humanitni/zsv/index.md)
+- [Společenské vědy](./humanitni/zsv/index.md)
 
 ### Jazyky
 
-* [Čeština](./cestina/index.md)
-* [Angličtina](./anglictina/index.md)
+- [Čeština](./cestina/index.md)
+- [Angličtina](./anglictina/index.md)
 
 ### Přírodovědný
 
-* [Biologie](./prirodovedny/biologie/index.md)
+- [Biologie](./prirodovedny/biologie/index.md)
 
 ### Matematicko-fyzikální
 
-* [Matematika](./matika/index.md)
-* [Informatika](./informatika/index.md)
+- [Matematika](./matika/index.md)
+- [Informatika](./informatika/index.md)

@@ -1,6 +1,12 @@
 # Matury
 
-Repozitář obsahující zápisky a příklady s řešením na maturity pro množství předmětů a seminářů.
+Repozitář obsahující zápisky a příklady s řešením k maturitním otázkám pro množství předmětů a seminářů.
+
+Hlavní stránka na [https://krykomdev.github.io/Matury/](https://krykomdev.github.io/Matury/).
+
+## Přispívání
+
+Jak přispívat si přečtěte v [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Autoři
 
