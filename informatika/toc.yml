@@ -83,10 +83,8 @@
         - name: "Bezpečnostní zásady a ochrana dat"
           href: "okruhy/2027/Bezpecnost.md"
 
-    - name: Etika a právo
-      items:
-        - name: "Etické zásady a právní normy související s informatikou"
-          href: "okruhy/2027/Pravo.md"
+    - name: Etické zásady a právní normy související s informatikou
+      href: "okruhy/2027/Pravo.md"
 
     - name: Algoritmizace a programování
       items:
@@ -123,15 +121,11 @@
         - name: "Multimédia"
           href: "okruhy/2027/Multimedia.md"
 
-    - name: Moderní technologie
-      items:
-        - name: "Umělá inteligence"
-          href: "okruhy/2027/AI.md"
+    - name: Umělá inteligence
+      href: "okruhy/2027/AI.md"
 
     - name: Fotografování
-      items:
-        - name: "Fotografování"
-          href: "okruhy/2027/Fotografie.md"
+      href: "okruhy/2027/Fotografie.md"
 
 - name: Úlohy
   items:
