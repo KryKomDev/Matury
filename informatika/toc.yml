@@ -70,7 +70,7 @@
         - name: "Periferní zařízení"
           href: "okruhy/2027/Periferie.md"
         - name: "Operační systémy"
-          href: "okruhy/2027/Os.md"
+          href: "okruhy/2027/OS.md"
 
     - name: Reprezentace informací, sítě a bezpečnost
       items:
