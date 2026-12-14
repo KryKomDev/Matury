@@ -53,7 +53,20 @@
       "_calloutWarningColor": "#c28548",
       "_calloutCautionHeading": "Pozor!",
       "_calloutCautionColor": "#c24848",
-      "_appFooter": "<span>Copyright &copy; 2026-2027 <a href='https://github.com/KryKomDev/Matury/blob/main/AUTHORS.md' target='_blank'>Autoři</a> · Licencováno pod CC-BY-SA 4.0 · Zdrojový kód na <a href='https://github.com/KryKomDev/Matury' target='_blank'>GitHub</a> · Generováno pomocí <a href='https://dotnet.github.io/docfx/' target='_blank'>DocFX</a> s šablonou <a href='https://github.com/KryKomDev/PhaseK4docfx' target='_blank'>PhaseK4docfx</a></span>"
+      "_appFooter": "<span>Copyright &copy; 2026-2027 <a href='https://github.com/KryKomDev/Matury/blob/main/AUTHORS.md' target='_blank'>Autoři</a> · Licencováno pod CC-BY-SA 4.0 · Zdrojový kód na <a href='https://github.com/KryKomDev/Matury' target='_blank'>GitHub</a> · Generováno pomocí <a href='https://dotnet.github.io/docfx/' target='_blank'>DocFX</a> s šablonou <a href='https://github.com/KryKomDev/PhaseK4docfx' target='_blank'>PhaseK4docfx</a></span>",
+      "_customCallouts": [
+        {
+          "name": "quote",
+          "heading": "Citát",
+          "color": "#ced2de",
+          "icon": "format_quote"
+        }
+      ]
+    },
+    "markdownEngineProperties": {
+      "alerts": {
+        "quote": "quote citat"
+      }
     }
   }
 }
