@@ -1,7 +1,9 @@
 # Autoři
 
-- [KryKom](https://github.com/KryKom) - matematika, úpravy informatiky
-- [ZlomenyMesic](https://github.com/ZlomenyMesic) - matematika
+| Autor  | Zásluhy  |
+|---|---|
+| [KryKom](https://github.com/KryKomDev)  | M, CsIt, AJ, ČJ, technické záležitosti |
+| [ZlomenyMesic](https://github.com/ZlomenyMesic) | M, CsIt  |
 
 # Speciální poděkování
 
