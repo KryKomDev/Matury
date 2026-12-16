@@ -14,13 +14,12 @@
     "resource": [
       {
         "files": [
-          "images/**",
-          "informatika/assets/**",
           "informatika/ulohy/2026/texty/**",
           "informatika/ulohy/2026/web/**",
           "informatika/ulohy/2026/*.pdf",
-          "informatika/okruhy/2027/zdroje/**",
-          "gl.png"
+          "gl.png",
+          "**/assets/**",
+          "**/zdroje/**"
         ],
         "exclude": [
           "**/*.md",
