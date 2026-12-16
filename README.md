@@ -7,6 +7,7 @@ Hlavní stránka na [https://krykomdev.github.io/Matury/](https://krykomdev.gith
 ## Přispívání
 
 Jak přispívat si přečtěte v [CONTRIBUTING.md](CONTRIBUTING.md).
+Aby poznámky byly krásné, doporučujeme si prohlédnout [FORMATTING.md](FORMATTING.md).
 
 ## Autoři
 
