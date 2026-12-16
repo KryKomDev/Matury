@@ -111,9 +111,11 @@
 - kernelspace a userspace - oddělené části virtuální paměti a režimů běhu procesoru pro zvýšení bezpečnosti
 - typy jader: monolitické, vrstvené, mikrojádro, modulární, hybridní, hypervisorové, VM
 
+### Jádro (Kernel)
+
 ![img.png](../../assets/os-architectures.png)
 
-### Monolitické jádro
+#### Monolitické jádro
 
 - FS, ovladače, plánovač procesů, správa paměti atd. běží společně v jednom kernel space
 - velmi rychlé
@@ -121,14 +123,14 @@
 - chyba v jednom z prvků může způsobit chybu celého systému,
 - např. Linux, FreeBSD
 
-### Vrstvené (Layered) jádro
+#### Vrstvené (Layered) jádro
 
 - striktní uspořádaní do vrstev, každá s vlastními funkcemi a oprávněními
 - nejnižší vrstvou je hardware, nevyšší je userspace
 - každá vrstva má přístup ke každé nižší vrstvě, ale vše závisí na oprávněních (a nastaveních) použité vrstvy
 - chyba v jedné vrstvě nezpůsobí chybu celého systému
 
-### Mikrojádro
+#### Mikrojádro
 
 - jádro obsahuje pouze absolutní minimum (plánovač procesů, správa paměti, meziprocesovoá komunikace - IPC)
 - ovladače, FS atd. jsou samostatné procesy
@@ -137,24 +139,57 @@
 - pomalejší (kvůli častému IPC a přepínání kontextu)
 - např. Minix
 
-### Hybridní jádro
+#### Hybridní jádro
 
 - kombinace mikrojádra a monolitického jádra (popř. vrstveného jádra)
 - např. FS běží v kernelspace
 - dobrý kompromis výkonu a modularity
 - např. Windows NT
 
-### Virtuální stroj (Virtual Machine)
+#### Virtuální stroj (Virtual Machine)
 
 - virtualizace (simulace) hardwaru
 - pro absolutní oddělení procesů od opravdového hardwaru
 - velmi pomalé a náročné na výkon
 
-### Kontejnery
+#### Kontejnery
 
 - virtualizace jádra (např. Linuxu u WSL nebo Docker)
 - nižší bezpečnost než VM; chyba může ohrozit všechny kontejnery
 - skoro stejně rychlé jako opravdové jádro
+
+### Ovladače
+
+- API pro práci se specifickým hardware
+
+### Uživatelská rozhraní (UI)
+
+- slouží k interakci s uživatelem
+- CLI (Shell), TUI, GUI
+
+#### CLI
+
+- Command Line Interface; příkazový řádek
+- uživatel píše textové příkazy, které pak zpracuje **shell**
+- na Windows většinou v souborech `.bat` (starý Windows shell), `.cmd` (trošku novější) a `.ps1` (pro PowerShell) 
+- na Linuxu většinou v souborech `.sh` (Unix shell) a `.bash` (Bourne Again Shell)
+
+#### TUI
+
+> [!QUOTE]
+> How do you generate a random string?
+> You sit a web designer in front of Vim and tell him to save and exit.
+
+- Textual User Interface; Textové uživatelské rozhraní
+- podobné GUI, ale všechny grafické prvky jsou textové
+- např. editory `vim`, `nano`, `ms-edit`, průzkumník souborů Norton Commander
+- používané před vynálezem GUI (počítače uměly zobrazovat pouze text)
+
+#### GUI
+
+- Graphical User Interface; Grafické uživatelské rozhraní
+- vizuální prvky z pixelů
+- zdaleka nejběžnější a nejpoužívanější UI
 
 ---
 
