@@ -39,28 +39,47 @@
       "_gitRepo": "https://github.com/KryKomDev/Matury",
       "_appLogoPath": "gl.png",
       "_appFaviconPath": "gl.png",
-      "_accentColor": "#939ae6",
+      "_accentColor": "#0000ff",
       "_enableSearch": true,
       "pdf": false,
       "_calloutNoteHeading": "Poznámka",
-      "_calloutNoteColor": "#3d7dcc",
       "_calloutTipHeading": "Tip",
-      "_calloutTipColor": "#3dcc95",
       "_calloutImportantHeading": "Důležité",
-      "_calloutImportantColor": "#c732bf",
       "_calloutWarningHeading": "Varování",
-      "_calloutWarningColor": "#c28548",
       "_calloutCautionHeading": "Pozor!",
-      "_calloutCautionColor": "#c24848",
-      "_appFooter": "<span>Copyright &copy; 2026-2027 <a href='https://github.com/KryKomDev/Matury/blob/main/AUTHORS.md' target='_blank'>Autoři</a> · Licencováno pod CC-BY-SA 4.0 · Zdrojový kód na <a href='https://github.com/KryKomDev/Matury' target='_blank'>GitHub</a> · Generováno pomocí <a href='https://dotnet.github.io/docfx/' target='_blank'>DocFX</a> s šablonou <a href='https://github.com/KryKomDev/PhaseK4docfx' target='_blank'>PhaseK4docfx</a></span>",
+      "_calloutNoteColor": "#4493f8",
+      "_calloutTipColor": "#3fb950",
+      "_calloutImportantColor": "#aa5dff",
+      "_calloutWarningColor": "#ffb628",
+      "_calloutCautionColor": "#ff2734",
+      "_appFooter": "<span>Copyright &copy; 2027 <a href='https://github.com/KryKomDev/Matury/blob/main/AUTHORS.md' target='_blank'>Autoři</a> · Licencováno pod CC-BY-SA 4.0 · Zdrojový kód na <a href='https://github.com/KryKomDev/Matury' target='_blank'>GitHub</a> · Generováno pomocí <a href='https://dotnet.github.io/docfx/' target='_blank'>DocFX</a> s šablonou <a href='https://github.com/KryKomDev/PhaseK4docfx' target='_blank'>PhaseK4docfx</a></span>",
       "_customCallouts": [
         {
           "name": "quote",
           "heading": "Citát",
           "color": "#ced2de",
-          "icon": "format_quote"
+          "icon": "format_quote",
+          "outlineStyle": "dashed"
+        },
+        {
+          "name": "todo",
+          "heading": "Dodělat!",
+          "color": "#c1bacf",
+          "icon": "checklist",
+          "outlineStyle": "dashed"
         }
-      ]
+      ],
+      "_contentFont": "\"JetBrains Mono\", monospace",
+      "_fontSources": [
+        "https://fonts.googleapis.com/css2?family=JetBrains+Mono&family=Space+Grotesk&family=Google+Sans&display=swap"
+      ],
+      "_headingSpacing": "relaxed",
+      "_headings": {
+        "sizeScale": 1.3,
+        "transform": "none",
+        "weight": "900",
+        "color": { "dark": "#c1bacf", "light": "#221633" }
+      }
     },
     "markdownEngineProperties": {
       "alerts": {
