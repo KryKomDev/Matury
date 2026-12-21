@@ -10,7 +10,7 @@
 [CmdletBinding()]
 param(
   [string]$Destination = "templates/phasek4docfx",
-  [string]$Repo = "",
+  [string]$Repo = "KryKomDev/PhaseK4docfx",
   [string]$Version = "latest",
   [switch]$Local
 )
