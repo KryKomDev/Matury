@@ -17,7 +17,7 @@ author: Velíšek
 - svou literární kariéru odstartoval psaním povídek, které vycházely v různých časopisech
 - píše knihy pro děti i pro dospělé
 
-### Tvorba
+### Dílo
 
 - historické romány s tématy identity, změny, rodiny a příslušnosti
 - **romány**: *Chlapec v pruhovaném pyžamu*, *Krutý palác*, *V tomto domě straší*, *Chlapec na vrcholu hory*, *Neviditelné běsy srdce*
@@ -29,7 +29,7 @@ středu tragických historický událostí
 
 ---
 
-## Literárně historický kontext
+## Literárně-historický kontext
 
 - děj během druhé světové války, v době holokaustu
 - nacistické Německo pod vedením Adolfa Hitlera systematicky pronásledovalo a
@@ -51,19 +51,18 @@ vyvražďovalo Židy a další menšiny
 - **hlavní myšlenka**: Kniha zdůrazňuje, jak nebezpečné je žít v nevědomosti, přijímat autoritu bez otázek a nevidět „druhé“ jako lidské bytosti. Dětská čistota a schopnost navázat přátelství kontrastuje s krutostí a absurditou nacistického režimu. Přátelství mezi Brunem a Šmuelem ukazuje, že lidskost může překlenout i ty netvrdší hranice, ale také, že nevědomost a slepá poslušnost mohou mít fatální následky.
 - **námět**: reálný koncentrační tábor Osvětim a Berlín za 2. sv. v.
 - **časoprostor**: Druhá světová válka, kolem roku 1942, Berlín, poté Oušic (Osvětim)
+- **kompozice**: chronologická, členěno do 20 kapitol
 - **vypravěč**: er-forma, vševědoucí vypravěč, zaměřený na Brunův pohled a vnímání světa
 - úhel pohledu je omezený dětskou nevinností a neznalostí, což zvyšuje tragický efekt
 - **jazyk a styl**: spisovný jazyk, slovní zásoba je jednoduchá, ironie, kontrast mezi dětskou nevinností a realitou, opakování slov a motivů 
 
 ### Charakteristiky postav
 
-- **Bruno**: Devítiletý syn nacistického důstojníka, zvědavý, přátelský, dobrodružný,
-nechápe realitu holokaustu, touží po přátelství a spravedlnosti. Říká to, co si myslí.
+- **Bruno**: Devítiletý syn nacistického důstojníka, zvědavý, přátelský, dobrodružný, nechápe realitu holokaustu, touží po přátelství a spravedlnosti. Říká to, co si myslí.
 - **Šmuel**: devítiletý židovský chlapec, vězeň v táboře, má narozeniny ve stejný den jako Bruno, vyhublý, klidný, laskavý, trpělivý, vděčný za Brunovu pozornost a jeho kamarád
 - **Gretel**: Brunova sestra, snaží se být dospělá, zamilovaná do poručíka Kotlera, ovlivněna nacistickou propagandou, podle Bruna otravná
 - **otec**: Nacistický důstojník, oddaný režimu, autoritativní, odtažitý
-- **matka**: nešťastná z nové situace, vnitřně nesouhlasí s manželskou prací, ale podřizuje
-se
+- **matka**: nešťastná z nové situace, vnitřně nesouhlasí s manželskou prací, ale podřizuje se
 - **Poručík Kotler**: mladý, arogantní, povýšený, ztělesňuje nacistickou krutost
 - **Fíra**: Adolf Hitler, hlavní nacista
 
@@ -96,7 +95,7 @@ se
 > plotem dostal. Uvědomí si, že jeho vlastní syn zemřel v táboře, který sám
 > pomáhal provozovat.
 
-### Filmové zpracování 
+### Další zpracování
 
 - z roku 2008
 - režisér Mark Herman

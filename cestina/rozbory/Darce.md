@@ -17,9 +17,11 @@ author: Velíšek
 - v jejích knihách hodně autobiografické prvky
 - *Dárce* se stal jednou z nejvlivnějších YA dystopií a je součástí školních osnov
 
-### Tvorba
+### Dílo
 
 - romány: *Spočítej hvězdy*, *Hledání modré*, *Posel v temném lese*
+
+---
 
 ## Literárně-historický kontext
 
@@ -29,7 +31,9 @@ author: Velíšek
 - pilíř žánru YA dystopie
 - inspirace pro Hunger Games, Divergence…
 
-## Rozbor díla
+---
+
+## Rozbor
 
 - **druh**: epika
 - **žánr**: dystopický/utopický román pro mládež
@@ -56,13 +60,13 @@ author: Velíšek
 
 ### Charakteristiky postav
 
-- Jonas: citlivý, pozorný, zpočátku poslušný chlapec; postupně se u něj rozvíjí kritické myšlení, empatie a odvaha ke vzdoru. Dynamická postava – prochází zásadním vývojem.
-- Dárce: moudrý, unavený stařec nesoucí tíhu všech vzpomínek lidstva; mentor a otcovská postava, sám poznamenaný bolestí i krásnou pamětí
-- Otec: laskavý na povrchu, ale mravně otupělý systémem – vykonává „vyřazení“
+- **Jonas**: citlivý, pozorný, zpočátku poslušný chlapec; postupně se u něj rozvíjí kritické myšlení, empatie a odvaha ke vzdoru. Dynamická postava – prochází zásadním vývojem.
+- **Dárce**: moudrý, unavený stařec nesoucí tíhu všech vzpomínek lidstva; mentor a otcovská postava, sám poznamenaný bolestí i krásnou pamětí
+- **Otec**: laskavý na povrchu, ale mravně otupělý systémem – vykonává „vyřazení“
 novorozenců bez pocitu viny, ukázka banality zla
-- Matka: loajální k Společenství, představuje konformního občana
-- Fiona, Asher: Jonasovi vrstevníci, kteří v systému zůstávají a přijímají svá přiřazení bez odporu
-- Gabriel: nemluvně, jehož osud spustí Jonasovo rozhodnutí k útěku; symbol nevinnosti a budoucnosti
+- **Matka**: loajální k Společenství, představuje konformního občana
+- **Fiona, Asher**: Jonasovi vrstevníci, kteří v systému zůstávají a přijímají svá přiřazení bez odporu
+- **Gabriel**: nemluvně, jehož osud spustí Jonasovo rozhodnutí k útěku; symbol nevinnosti a budoucnosti
 
 ### Děj
 
