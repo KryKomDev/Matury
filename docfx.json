@@ -83,7 +83,8 @@
     },
     "markdownEngineProperties": {
       "alerts": {
-        "quote": "quote citat"
+        "quote": "quote citat",
+        "todo": "todo udelat dodelat ukol"
       }
     }
   }
